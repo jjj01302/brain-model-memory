@@ -1,0 +1,2 @@
+# One old value per line. rule_check.py flags any doc that still contains it.
+# example: score of 85
