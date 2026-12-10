@@ -11,7 +11,7 @@ Read less every session, stop rule copies from drifting apart, and let unused no
 - A weekly "sleep cleanup" promotes what is used and lets unused notes fade. Nothing is deleted without a report first.
 
 **Free (this repo):** the full skill, templates and guides, MIT licensed.
-**Pro pack:** helper scripts (rule check, weekly cleanup) and extra references, as a one-time download. Link coming soon.
+**Pro pack:** helper scripts (rule check, weekly cleanup) and extra references, as a one-time download: [Brain-Model Memory Pro on Capafy](https://capafy.ai/agent/2297144321).
 
 ## The problem
 Long-running agent projects accumulate notes, rules and guides. Sooner or later: the agent re-reads everything every time, the same rule says three different things in three files, and nobody dares delete anything.
