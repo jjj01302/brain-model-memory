@@ -3,6 +3,16 @@
 **A memory and instruction system for Claude (or any LLM agent) modeled on how a human brain works.**
 Read less every session, stop rule copies from drifting apart, and let unused notes fade instead of piling up.
 
+## Watch (82 seconds)
+[▶ Watch the 82-second overview](https://github.com/jjj01302/brain-model-memory/blob/main/media/brain-model-memory-promo-82s.mp4) (open the file page and press Play, or download it)
+
+- Read less each session: only the core (≤15 lines) is loaded every time.
+- One original per rule, version-tagged copies, so rules stop drifting apart.
+- A weekly "sleep cleanup" promotes what is used and lets unused notes fade. Nothing is deleted without a report first.
+
+**Free (this repo):** the full skill, templates and guides, MIT licensed.
+**Pro pack:** helper scripts (rule check, weekly cleanup) and extra references, as a one-time download. Link coming soon.
+
 ## The problem
 Long-running agent projects accumulate notes, rules and guides. Sooner or later: the agent re-reads everything every time, the same rule says three different things in three files, and nobody dares delete anything.
 
